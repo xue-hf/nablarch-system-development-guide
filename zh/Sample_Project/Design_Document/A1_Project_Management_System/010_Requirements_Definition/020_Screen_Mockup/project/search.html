@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.2/css/all.css"
+        integrity="sha384-oS3vJWv+0UjzBfQzYUhtDYW+Pj2yciDJxpsK1OYPAYjqT085Qq/1cq5FLXAZQ7Ay" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.css">
+    <link rel="stylesheet" type="text/css"
+        href="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui-calendar/0.0.8/calendar.min.css" />
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/jquery@3.6.1/dist/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/semantic-ui@2.4.2/dist/semantic.min.js"></script>
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/semantic-ui-calendar/0.0.8/calendar.min.js"></script>
+    <style type="text/css">
+        .ui.menu .item i.logo {
+            /* 头部logo的边距 */
+            margin-right: 0.5em;
+        }
+
+        .main.container {
+            /* 内容部的边距 */
+            margin-top: 7em;
+        }
+
+        .ui.footer.segment {
+            /* 底部边距 */
+            margin: 1em 0em 0em;
+            padding: 0em 0em;
+        }
+    </style>
+    <script type="text/javascript">
+        $(function () {
+            $('.ui.calendar').calendar({
+                type: 'date',
+                formatter: {
+                    date: function (date) {
+                        var day = ('0' + date.getDate()).slice(-2);
+                        var month = ('0' + (date.getMonth() + 1)).slice(-2);
+                        var year = date.getFullYear();
+                        return year + '/' + month + '/' + day;
+                    }
+                }
+            });
+        });
+    </script>
+    <title>
+        项目搜索 | Proman
+    </title>
+</head>
+
+<body>
+    <div class="ui fixed inverted menu">
+        <div class="ui container">
+            <a href="#" class="header item">
+                <i class="logo fas fa-database"></i>Proman
+            </a>
+            <div class="right menu">
+                <a href="#" class="item">
+                    登出
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="ui main container">
+        <div class="ui grid">
+            <div class="four wide column">
+                <div class="ui vertical menu">
+                    <div class="item">
+                        <div class="header">项目管理</div>
+                        <div class="menu">
+                            <a class="item">项目搜索</a>
+                            <a class="item">项目登记</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                        <div class="header">客户管理</div>
+                        <div class="menu">
+                            <a class="item">客户搜索</a>
+                            <a class="item">客户登记</a>
+                        </div>
+                    </div>
+                    <div class="item">
+                    </div>
+                </div>
+            </div>
+            <div class="twelve wide column row">
+                <div class="sixteen wide column">
+                    <div class="ui huge header">项目搜索</div>
+                    <form class="ui form">
+                        <div class="two fields">
+                            <div class="field">
+                                <label>
+                                    事业部
+                                    <select class="ui dropdown">
+                                        <option value="">选择事业部</option>
+                                        <option value="1">事业部0001</option>
+                                        <option value="2">事业部0002</option>
+                                        <option value="3">事业部0003</option>
+                                        <option value="4">事业部0005</option>
+                                        <option value="5">事业部0005</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <div class="field">
+                                <label>
+                                    部门
+                                    <select class="ui dropdown">
+                                        <option value="">选择部门</option>
+                                        <option value="1">部门0001</option>
+                                        <option value="2">部门0002</option>
+                                        <option value="3">部门0003</option>
+                                        <option value="4">部门0004</option>
+                                        <option value="5">部门0005</option>
+                                    </select>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label>项目类型</label>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>新开发</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>维护开发</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>ERP导入支援</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>维护项目</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>运维</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>服务提供（开发·维护）</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>服务提供（开发·维护以外）</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>维护案件</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>其他</label>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label>项目分类</label>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>SS</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>S</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>A</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>B</label>
+                            </div>
+                            <div class="ui checkbox">
+                                <input type="checkbox">
+                                <label>C</label>
+                            </div>
+                            <div class="ui child checkbox">
+                                <input type="checkbox">
+                                <label>D</label>
+                            </div>
+                        </div>
+                        <div class="two fields">
+                            <div class="field">
+                                <label>销售额_实绩_FROM</label>
+                                <input type="text" placeholder="销售额_实绩_FROM">
+                            </div>
+                            <div class="field">
+                                <label>销售额_实绩_TO</label>
+                                <input type="text" placeholder="销售额_实绩_TO">
+                            </div>
+                        </div>
+                        <div class="two fields">
+                            <div class="field ui calendar">
+                                <label>开始日_FROM</label>
+                                <div class="ui input left icon">
+                                    <i class="calendar icon"></i>
+                                    <input type="text" placeholder="开始日_FROM">
+                                </div>
+                            </div>
+                            <div class="field ui calendar">
+                                <label>开始日_TO</label>
+                                <div class="ui input left icon">
+                                    <i class="calendar icon"></i>
+                                    <input type="text" placeholder="开始日_TO">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label>
+                                项目经理
+                                <select class="ui dropdown">
+                                    <option value="">选择项目经理</option>
+                                    <option value="1">用户0001</option>
+                                    <option value="2">用户0002</option>
+                                    <option value="3">用户0003</option>
+                                </select>
+                            </label>
+                        </div>
+                        <div class="two fields">
+                            <div class="field ui calendar">
+                                <label>结束日_FROM</label>
+                                <div class="ui input left icon">
+                                    <i class="calendar icon"></i>
+                                    <input type="text" placeholder="结束日_FROM">
+                                </div>
+                            </div>
+                            <div class="field ui calendar">
+                                <label>结束日_TO</label>
+                                <div class="ui input left icon">
+                                    <i class="calendar icon"></i>
+                                    <input type="text" placeholder="结束日_TO">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label>
+                                项目成员
+                                <select class="ui dropdown">
+                                    <option value="">选择项目成员</option>
+                                    <option value="1">用户0001</option>
+                                    <option value="2">用户0002</option>
+                                    <option value="3">用户0003</option>
+                                </select>
+                            </label>
+                        </div>
+                        <button class="ui primary button" type="submit">搜索</button>
+                        <button class="ui button" type="reset">重置</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<footer>
+    <div class="ui inverted vertical footer segment">
+        <div class="ui container">
+            TIS Inc
+        </div>
+    </div>
+</footer>
+</html>
